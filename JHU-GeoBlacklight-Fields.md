@@ -256,7 +256,7 @@ Note that multipart geometries, where one feature is made up of multiple simple 
 
 **Controlled Vocabularies:** [GeoBlacklight Icons](https://github.com/geoblacklight/geoblacklight-icons)
 
-**Instructions:** For items held by Johns Hopkins University, use the name “Johns Hopkins” for this element. Otherwise, look up the shortened name in the GeoBlacklight Icons repository. Make sure to copy and paste the name exactly as it is in the repository. 
+**Instructions:** For items held by Johns Hopkins University, use the name “Johns Hopkins” for this element. Otherwise, look up the shortened name in the GeoBlacklight Icons repository. Make sure to copy and paste the name exactly as it is in the repository.
 
 ---
 
