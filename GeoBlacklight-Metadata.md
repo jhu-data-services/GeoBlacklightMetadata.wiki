@@ -32,5 +32,3 @@ In the examples in this guide, the examples are shown how they would be entered 
 ```
 
 Some examples in JHU-GMAP are drawn from items in the Big Ten Academic Alliance Geoportal.
-
-For questions, help, or to report an error in this profile, please contact Data Services at dataservices@jhu.edu.
