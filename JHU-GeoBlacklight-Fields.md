@@ -21,24 +21,24 @@ Later, a script will automatically fit the bounding box into the ENVELOPE WKT (f
 <summary><b>Examples</b></summary>
 
 ***Example 1:***<br/>
-*Title*: Percent Population Under 18, Baltimore, Maryland, 1970
-*Spatial Coverage*: Baltimore, Maryland, United States
-*Bounding Box*: -76.711298,39.197233,-76.529676,39.371971
+*Title*: Percent Population Under 18, Baltimore, Maryland, 1970<br/>
+*Spatial Coverage*: Baltimore, Maryland, United States<br/>
+*Bounding Box*: -76.711298,39.197233,-76.529676,39.371971<br/>
 
 ***Example 2:***<br/>
-*Title*: Carte de la Baie de Chesapeake et de la Partie Navigable des Rivieres, James, York, Patowmack, Patuxen, Patapsco, North-East, Choptank et Pokomack
-*Spatial Coverage*: Chesapeake Bay, United States
-*Bounding Box*: -77.3929,36.7947,-75.1627,39.634
+*Title*: Carte de la Baie de Chesapeake et de la Partie Navigable des Rivieres, James, York, Patowmack, Patuxen, Patapsco, North-East, Choptank et Pokomack<br/>
+*Spatial Coverage*: Chesapeake Bay, United States<br/>
+*Bounding Box*: -77.3929,36.7947,-75.1627,39.634<br/>
 
 ***Example 3:***<br/>
-*Title*: 108th Congressional Districts for the Delaware River Basin Area
-*Spatial Coverage*: West Branch Delaware River, Pennsylvania, United States
-*Bounding Box*: -80.989450,38.325955,-71.566326,45.022861
+*Title*: 108th Congressional Districts for the Delaware River Basin Area<br/>
+*Spatial Coverage*: West Branch Delaware River, Pennsylvania, United States<br/>
+*Bounding Box*: -80.989450,38.325955,-71.566326,45.022861<br/>
 
 ***Example 4:***<br/>
-*Title*: Plate 1, Montgomery County, 1917
-*Spatial Coverage*: Montgomery County, Maryland, United States
-*Bounding Box*: -77.284141,39.099501,-77.164321,39.152702
+*Title*: Plate 1, Montgomery County, 1917<br/>
+*Spatial Coverage*: Montgomery County, Maryland, United States<br/>
+*Bounding Box*: -77.284141,39.099501,-77.164321,39.152702<br/>
 </details>
 
 ---
