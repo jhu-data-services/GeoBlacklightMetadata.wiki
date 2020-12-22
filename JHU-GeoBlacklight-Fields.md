@@ -1,5 +1,3 @@
-## JHU GeoBlacklight Fields
-
 ### Bounding Box
 **URI:** solr_geom<br/>
 **Required:** Yes<br/>
@@ -43,11 +41,13 @@ Later, a script will automatically fit the bounding box into the ENVELOPE WKT (f
 *Bounding Box*: -77.284141,39.099501,-77.164321,39.152702
 </details>
 
+---
+
 ### Description
-**URI:** dc_description_s<br>
-**Required:** Yes<br>
-**Repeatable:** No<br>
-**Type:** String<br>
+**URI:** dc_description_s<br/>
+**Required:** Yes<br/>
+**Repeatable:** No<br/>
+**Type:** String<br/>
 **Displayed:** Yes
 
 ***Definition:*** A description of the resource that may include additional relevant information, like data creation methods, data sources, and special licenses. If the description is minimal or lacking, it can be improved by concatenating available metadata fields, such as title, date, format, and place.
@@ -63,7 +63,7 @@ Include the following information if applicable:
   - Edition statement.
   - Series statement.
 
-*Summary components:*<br>
+*Summary components:*<br/>
 Include the following information if applicable and easily identified:
   - The specific information represented by the resource, including the subjects or categories of the resource.
   - Spatial coverage of the resource.
@@ -76,15 +76,18 @@ Include the following information if applicable and easily identified:
   - Data processing.
   - Data definitions.
 
-*Scale components:*<br>
+*Scale components:*<br/>
 Include the following information if applicable and easily identified:
   - Scale information.
   - Projection information.
   - Resolution information.
 
-***Example 1:***<br>
-*Title components:*<br>
-Title: MNDNR Administered State Forest Roads<br>
+<details>
+<summary><b>Examples</b></summary>
+
+***Example 1:***<br/>
+*Title components:*<br/>
+Title: MNDNR Administered State Forest Roads<br/>
 Temporal Coverage: 2014
 
 *Summary components:*
@@ -97,8 +100,8 @@ Purpose: To provide an inventory of the State Forest Road system for access to p
 *Description:* Minnesota Department of Natural Resources Administered State Forest Roads, 2014. Created to provide an inventory of the Minnesota State Forest Road system for access to perform resource management activities and as a reference for recreational activities. Roads administered by the Commissioner of Natural Resources to provide access to lands administered by the Division of Forestry. These roads are generally open to the public for recreational use. Some of the segments in this shapefile are components of County administered forest road systems which cross State land. State Forest Roads are classified as either system roads or minimum maintenance roads. System roads are generally well maintained and capable of supporting low-clearance highway licensed vehicles. Minimum maintenance roads are not capable of sustaining routine traffic by highway licensed vehicles. They are posted with signs which state "Road may be impassable. Travel at your own risk".
 
 ***Example 2:***
-*Title components:* <br>
-Title: Abandoned Mine Land Inventory Sites: Pennsylvania, 2019<br>
+*Title components:* <br/>
+Title: Abandoned Mine Land Inventory Sites: Pennsylvania, 2019<br/>
 Edition: Unknown
 
 *Summary components:*
@@ -111,11 +114,11 @@ Process_Description: Presently data is collected partly via hand drawn maps that
 
 *Description:* Abandoned Mine Land Inventory Sites: Pennsylvania, 2019. This data set portrays the approximate location of Abandoned Mine Land Problem Areas containing public health, safety, and public welfare problems created by past coal mining. It is a subset of data contained in the Office of Surface Mining (OSM) Abandoned Mine Land Inventory. This layer represents the AML Inventory Sites, which are the boundary of an entire problem area. All related AML point/polygon features must fit within the boundary of the designated problem area. This data set provides information needed to implement Title IV Abandoned Mine Reclamation, of the Surface Mining Control and Reclamation Act (SMCRA) of 1977. One of the major uses of this data set is for the reporting of annual Abandoned Mine Land Program accomplishments to Congress. In addition, the data is used in the National Atlas of the United States for geographic display and analysis at the national level, and for large regional areas. Presently data is collected partly via hand drawn maps that are then converted to a digital format or the data is received from field offices in a shapefile format.
 
-***Example 3:***<br>
-*Title components:*<br>
-Title: Wingate Quadrangle Maryland, MGS-01-257-1<br>
-Edition: Second Edition <br>
-Date of Photography: March 25, 1995<br>
+***Example 3:***<br/>
+*Title components:*<br/>
+Title: Wingate Quadrangle Maryland, MGS-01-257-1<br/>
+Edition: Second Edition <br/>
+Date of Photography: March 25, 1995<br/>
 Series statement: 7.5 Minute Series (Orthophotoquad)
 
 *Summary components:*
@@ -131,6 +134,10 @@ SCALE 1:24000
 Projection and 1000-meter grid ticks: Maryland State Plane Coordinate System
 
 *Description:* Wingate Quadrangle Maryland, 1995. MGS-01-257-1. Second Edition. From the 7.5 Minute Series (Orthophotoquad). This map compares shorelines from 1849, 1942, and 1995. The base image is a composite of resampled digital orthophoto quarter quads (Wingate - NE, NW, SE, SW) produced by the Maryland Department of Natural Resources (DNR) from aerial photography flown on March 25, 1995. 1849 shoreline from Historical Shorelines CZM Map 73A (Maryland Geological Survey, 1975); digitized using AutoCAD. 1942 shoreline from National Oceanic and Atmospheric Administration, National Ocean Service T-sheet T-8119; vectorized using CADCORE. 1995 orthophotoquad shoreline extracted from a DNR digital wetlands delineation based on photo interpretation of digital orthophoto quarter quads. This map was produced using the geographic information system TNTmips by Microimages, Inc. Partial funding was provided by a grant from the National Oceanic and Atmospheric Administration (Award No. NA 07OZ0 118), administered by the Maryland Department of Natural Resources, Coastal Zone Management Program (CZM Grant M0l-056 CZM 040). Scale 1:24000. Projection and 1000-meter grid ticks: Maryland State Plane Coordinate System.
+
+</details>
+
+---
 
 ### Format
 **URI:** dc_format_s<br/>
@@ -179,6 +186,8 @@ The identified file types can be classified into the following:
 *Notes*: This is a dataset file type, consisting of a file folder with the '.gdb' extension. Refer to the [GeoBlacklight Format Controlled Vocabulary](https://github.com/geoblacklight/geoblacklight/wiki/Format-values), Type: Dataset.<br/>
 *Format*: Geodatabase
 </details>
+
+---
 
 ### Geometry Type
 **URI:** layer_geom_type_s<br/>
@@ -234,6 +243,8 @@ Note that multipart geometries, where one feature is made up of multiple simple 
 *Geometry type*: Table
 </details>
 
+---
+
 ### Provenance
 **URI:** dct_provenance_s<br/>
 **Required:** Yes<br/>
@@ -247,6 +258,7 @@ Note that multipart geometries, where one feature is made up of multiple simple 
 
 **Instructions:** For items held by Johns Hopkins University, use the name “Johns Hopkins” for this element. Otherwise, lookup the shortened name in the GeoBlacklight Icons repository.
 
+---
 
 ### Slug
 **URI:** layer_slug_s<br/>
@@ -258,6 +270,8 @@ Note that multipart geometries, where one feature is made up of multiple simple 
 **Description:** A string appended to the base URL of a GeoBlacklight installation to create a unique landing page for each resource. It is visible to the user and serves the purpose of forming a persistent URL for each catalog item.
 
 **Instructions:** The slug will be auto-generated through the ingest process.
+
+---
 
 ### Spatial Coverage
 **URI:** dct_spatial_sm<br/>
@@ -283,8 +297,7 @@ Do not use ending punctuation. Always normalize your place names out to the coun
 | State or territory, country | British Columbia, Canada |
 | Country | Maldives |
 
-
-
+---
 
 ### Subject
 
@@ -299,7 +312,6 @@ Do not use ending punctuation. Always normalize your place names out to the coun
 **Controlled Vocabularies:** [Library of Congress Cartographic Genre](https://airtable.com/shrwU7SjndL5chKcs); [ISO Topic Category](https://airtable.com/shrAftLyILyjheDZx)
 
 **Instructions:** Geospatial data should have at least one [ISO Topic Category](https://airtable.com/shrAftLyILyjheDZx). Maps should have both a [Library of Congress Cartographic Genre](https://airtable.com/shrwU7SjndL5chKcs) (if applicable) and at least one [ISO Topic Category](https://airtable.com/shrAftLyILyjheDZx). Aerial imagery should have the ISO Topic Category of “Imagery and Base Maps”. Do not use Library of Congress Subject Headings to indicate the geography or spatial coverage of a resource. Copy the subject string exactly from its controlled vocabulary; do not alter its capitalization.
-
 
 
 <details>
@@ -329,6 +341,8 @@ Do not use ending punctuation. Always normalize your place names out to the coun
 *Subjects(s):* Zoning maps|Planning and Cadastral<br/>
 </details>
 
+---
+
 ### Title
 
 **URI:** dc_title_s<br/>
@@ -348,6 +362,9 @@ When practical, titles for GIS data are changed to the format theme: place. Date
 For scanned maps, use their official title from [Catalyst](https://catalyst.library.jhu.edu/) or Horizon (the library catalog) or [WorldCat ](https://www.worldcat.org/)for this element. Include the subtitle (subfield b in field 245). Remove any ending punctuation, including periods and backslashes. Do not include the statement of responsibility (subfield c in field 245). If known, always append date of publication or temporal coverage to the end of the title.
 
 If there is no official name of a scanned map (for instance, a map from an atlas), use the title or heading printed on the map as a starting point. Keep any series numbering associated with the title. If the title does not include enough information to make the geographic location of the map apparent, append additional location or series information to the title. If known, always append date of publication or temporal coverage to the end of the title. Spell out any abbreviations. Do not add ending punctuation. Please use sentence-case capitalization.
+
+<details>
+<summary><b>Examples</b></summary>
 
 ***Example 1:***<br/>
 *Printed on map:* CARTE PARTICULIERE DE VIRGINIE, MARYLAND, PENNSILVANIE. La Nouvelle Iarsey Orient et Occidentale.<br/>
@@ -372,13 +389,16 @@ If there is no official name of a scanned map (for instance, a map from an atlas
 *Date Issued:* 1982<br/>
 *Title:* Map 5-1: Sampling locations and sulfur content, Patuxent River and vicinity, Maryland, 1982
 
+</details>
+
+---
 
 ## Type
 
-**URI:** dc_type_s<br>
-**Required:** Yes<br>
-**Repeatable:** Yes<br>
-**Type:** String<br>
+**URI:** dc_type_s<br/>
+**Required:** Yes<br/>
+**Repeatable:** Yes<br/>
+**Type:** String<br/>
 **Displayed:** Yes
 
 **Description:** A descriptive word that indicates the larger genre of the resource. This element is useful for categorizing between datasets, scanned maps, and collections.
@@ -414,12 +434,14 @@ Description: Abandoned Mine Land Inventory Points: Pennsylvania, 2018. This data
 *Type:* Image
 </details>
 
+---
+
 ## Creator
 
-**URI:** dc_creator_sm<br>
-**Required:** No<br>
-**Repeatable:** Yes<br>
-**Type:** Array<br>
+**URI:** dc_creator_sm<br/>
+**Required:** No<br/>
+**Repeatable:** Yes<br/>
+**Type:** Array<br/>
 **Displayed:** Yes
 
 **Description:** The person(s) or organization(s) that created the resource. The dc_creator_sm field is best reserved for instances in which an individual person has collected, produced, or generated analyses of data (as opposed to an agency releasing a data product or resource).
@@ -434,24 +456,31 @@ If there is no established heading created for the publisher:
 
 2. Create a local version of the creator’s name according to the Library of Congress Name Authority Guidelines summarized in [Appendix B](#Appendix_B). For clarification, help, or more details on how to construct names, please contact Technical Services.
 
-***Example 1:***<br>
-*Title:* A new map of Louisiana with its canals, roads and distances from place to place along the stage and steam boat routes, 1839<br>
-*Information on map:* By H.S. Tanner; Published by H.S. Tanner, No.144 Chestnut Street, Philadelphia<br>
-*Publisher(s):* Tanner, Henry Schenck, 1786-1858<br>
-*Date Issued:* 1839<br>
+<details>
+<summary><b>Examples</b></summary>
+
+***Example 1:***<br/>
+*Title:* A new map of Louisiana with its canals, roads and distances from place to place along the stage and steam boat routes, 1839<br/>
+*Information on map:* By H.S. Tanner; Published by H.S. Tanner, No.144 Chestnut Street, Philadelphia<br/>
+*Publisher(s):* Tanner, Henry Schenck, 1786-1858<br/>
+*Date Issued:* 1839<br/>
 *Creator(s):* Tanner, Henry Schenck, 1786-1858
 
-***Example 2:***<br>
-*Title:* Tree Canopy Change, Derived from Planimetric Land Cover & Elevation Data: Prince George's County, Maryland, 2009-2014<br>
-*Description:* Tree Canopy Change, Derived from Planimetric Land Cover & Elevation Data: Prince George's County, Maryland, 2009-2014. This layer is a high-resolution tree canopy change-detection layer for Prince George’s County, Maryland. It contains three tree-canopy classes for the period 2009-2014: (1) No Change; (2) Gain; and (3) Loss. It was created by first mapping tree canopy in 2014 using LiDAR and multispectral data and then comparing the new map directly to an existing tree-canopy map for the year 2009. Tree canopy that existed during both time periods was assigned to the No Change category while trees removed by development, storms, or disease were assigned to the Loss class. Trees planted during the interval were assigned to the Gain category, as were the edges of existing trees that expanded noticeably. Direct comparison was possible because both the 2009 and 2014 maps were created using object-based image analysis (OBIA) and included similar source datasets (LiDAR-derived surface models, multispectral imagery, and thematic GIS inputs). No accuracy assessment was conducted, but the dataset was subjected to comprehensive manual review and correction.<br>
-*Publisher(s):* Prince George's County (Md.). Planning Department<br>
+***Example 2:***<br/>
+*Title:* Tree Canopy Change, Derived from Planimetric Land Cover & Elevation Data: Prince George's County, Maryland, 2009-2014<br/>
+*Description:* Tree Canopy Change, Derived from Planimetric Land Cover & Elevation Data: Prince George's County, Maryland, 2009-2014. This layer is a high-resolution tree canopy change-detection layer for Prince George’s County, Maryland. It contains three tree-canopy classes for the period 2009-2014: (1) No Change; (2) Gain; and (3) Loss. It was created by first mapping tree canopy in 2014 using LiDAR and multispectral data and then comparing the new map directly to an existing tree-canopy map for the year 2009. Tree canopy that existed during both time periods was assigned to the No Change category while trees removed by development, storms, or disease were assigned to the Loss class. Trees planted during the interval were assigned to the Gain category, as were the edges of existing trees that expanded noticeably. Direct comparison was possible because both the 2009 and 2014 maps were created using object-based image analysis (OBIA) and included similar source datasets (LiDAR-derived surface models, multispectral imagery, and thematic GIS inputs). No accuracy assessment was conducted, but the dataset was subjected to comprehensive manual review and correction.<br/>
+*Publisher(s):* Prince George's County (Md.). Planning Department<br/>
 *Creator(s):* University of Vermont. Spatial Analysis Laboratory
 
-***Example 3:***<br>
+***Example 3:***<br/>
 *Title:* Gap Analysis Program, Avian Habitat Models 90 Meter: Pennsylvania, 2000
-*Date Issued:* 2000<br>
-*Creator(s):* Myers, Wayne L., 1942-|Bishop, Joseph A.<br>
+*Date Issued:* 2000<br/>
+*Creator(s):* Myers, Wayne L., 1942-|Bishop, Joseph A.<br/>
 *Publisher(s):* Pennsylvania State University. Institutes of the Environment
+
+</details>
+
+---
 
 ## Date Issued
 
@@ -464,6 +493,9 @@ If there is no established heading created for the publisher:
 **Description:** The publication date for the resource.
 
 **Instructions:** If available, add the publication date in form YYYY or YYYY-MM-DD.  Use one dash without any additional spaces between the year, month, and day integers.
+
+<details>
+<summary><b>Examples</b></summary>
 
 ***Example 1:***<br/>
 *Title on map:* Bird's eye view of the city of Annapolis, Md<br/>
@@ -479,6 +511,9 @@ If there is no established heading created for the publisher:
 *Title:* Tree Canopy Change, Derived from Planimetric Land Cover & Elevation Data: Prince George's County, Maryland, 2009-2014<br/>
 *Temporal coverage:* 2009-2014<br/>
 *Date Issued:* 2015-02-10
+</details>
+
+---
 
 ### Language
 
@@ -491,6 +526,9 @@ If there is no established heading created for the publisher:
 **Description:** Indicates the language(s) of the data or map.
 
 **Instructions:** For resources with textual information, spell out the name of its language(s) in English (e.g., "French"). Capitalize the first letter of the language. Do not include punctuation.
+
+<details>
+<summary><b>Examples</b></summary>
 
 ***Example 1:***<br/>
 *Title:* Portugallia et Algarbia quae olim Lusitania, 1645<br/>
@@ -505,11 +543,15 @@ If there is no established heading created for the publisher:
 *Title:* Address Points: Washington County, Ohio, 2015<br/>
 *Language:* English
 
+</details>
+
+---
+
 ### Layer ID
-**URI:** layer_id_s<br>
-**Required:** No<br>
-**Repeatable:** No<br>
-**Type:** String<br>
+**URI:** layer_id_s<br/>
+**Required:** No<br/>
+**Repeatable:** No<br/>
+**Type:** String<br/>
 **Displayed:** No
 
 **Description:** The Layer ID is used to point to specific layers within a geospatial web service. It indicates the layer id for any WMS or WFS web services listed in the dct_references_s field.
@@ -518,9 +560,11 @@ If there is no established heading created for the publisher:
 
 ***Example:***
 
-*Title:* Cemeteries: Howard County, Maryland, 2014<br>
-*References:* {\"http://www.opengis.net/def/serviceType/ogc/wfs\":\"https://data.howardcountymd.gov/geoserver/wfs\",\"http://www.opengis.net/def/serviceType/ogc/wms\":\"https://data.howardcountymd.gov/geoserver/wms\",\"http://schema.org/url\":\"https://data.howardcountymd.gov/\"}<br>
+*Title:* Cemeteries: Howard County, Maryland, 2014<br/>
+*References:* {\"http://www.opengis.net/def/serviceType/ogc/wfs\":\"https://data.howardcountymd.gov/geoserver/wfs\",\"http://www.opengis.net/def/serviceType/ogc/wms\":\"https://data.howardcountymd.gov/geoserver/wms\",\"http://schema.org/url\":\"https://data.howardcountymd.gov/\"}<br/>
 *Layer ID:* general:Cemeteries
+
+---
 
 ### Modified Date
 
@@ -536,12 +580,14 @@ If there is no established heading created for the publisher:
 
 For the individual creating and/or running the script: Use the XML Schema dateTime format (YYYY-MM-DDThh:mm:ssZ) to indicate when the metadata was last modified. Do not use this field to show when the resource itself was last modified. This field is solely concerned with the modification of the JSON metadata record.
 
+---
+
 ### Publisher
 
-**URI:** dc_publisher_sm <br>
-**Required:** No<br>
-**Repeatable:** Yes<br>
-**Type:** Array<br>
+**URI:** dc_publisher_sm <br/>
+**Required:** No<br/>
+**Repeatable:** Yes<br/>
+**Type:** Array<br/>
 **Displayed:** Yes
 
 ***Description:*** The organization that made the original resource available.
@@ -558,21 +604,28 @@ If there is no established heading created for the publisher:
 
 2. If no name exists in the geoportal, create a local form of the publisher’s name according to the Library of Congress Name Authority Guidelines summarized in [Appendix B](#Appendix_B). For clarification, help, or more details on how to construct names, please contact Technical Services.
 
-***Example 1:***<br>
-*Title:* Geological map of Duluth and vicinity, St. Louis County, Minnesota: Bedrock Geology, 1964<br>
-*From map:* Geological map of Duluth and vicinity, St. Louis County, Minnesota: Bedrock Geology by Richard B. Taylor; Geological Survey Paul K. Sims, Director<br>
-*Publisher:* Minnesota Geological Survey<br>
+<details>
+<summary><b>Examples</b></summary>
+
+***Example 1:***<br/>
+*Title:* Geological map of Duluth and vicinity, St. Louis County, Minnesota: Bedrock Geology, 1964<br/>
+*From map:* Geological map of Duluth and vicinity, St. Louis County, Minnesota: Bedrock Geology by Richard B. Taylor; Geological Survey Paul K. Sims, Director<br/>
+*Publisher:* Minnesota Geological Survey<br/>
 *Creator:* Taylor, Richard B.
 
-***Example 2:***<br>
-*Title:* Wooded Areas: Allegheny County, Pennsylvania, 2011<br>
-*Publisher:* Allegheny County (Pa.)<br>
+***Example 2:***<br/>
+*Title:* Wooded Areas: Allegheny County, Pennsylvania, 2011<br/>
+*Publisher:* Allegheny County (Pa.)<br/>
 *Creator:* Allegheny County (Pa.). Division of Computer Services. Geographic Information Systems Group
 
-***Example 3:***<br>
-*Title:* Lidar-Derived Shaded Relief, Maryland Imap: Baltimore County, Maryland, 2015<br>
-*Publisher:* Maryland<br>
+***Example 3:***<br/>
+*Title:* Lidar-Derived Shaded Relief, Maryland Imap: Baltimore County, Maryland, 2015<br/>
+*Publisher:* Maryland<br/>
 *Creator:* Maryland. Department of Information Technology. Geospatial Services Team
+
+</details>
+
+---
 
 ### Solr Year
 **URI:** solr_year_i<br/>
@@ -584,6 +637,9 @@ If there is no established heading created for the publisher:
 **Description:** A four digit integer representing a year of temporal coverage or date issued for the resource.
 
 **Instructions:** If possible, use the earliest year from the Temporal Coverage field for this element. If no Temporal Coverage field exists, then use the year from the Date Issued field. If no date is provided for the Solr Year element, it will default to 9999, so an estimate is preferred.
+
+<details>
+<summary><b>Examples</b></summary>
 
 ***Example 1:***<br/>
 *Temporal Coverage:* 1900-1910<br/>
@@ -599,7 +655,9 @@ If there is no established heading created for the publisher:
 *Temporal Coverage:* Unknown<br/>
 *Date Issued:* 2011<br/>
 *Solr Year:* 2011
+</details>
 
+---
 
 ### Suppressed
 **URI:** suppressed_b<br/>
@@ -615,174 +673,34 @@ If there is no established heading created for the publisher:
 
 **Instructions:** Set to either “True" or "False". If set to True, the record will not appear in search results. It is still accessible from the Data Relations widget and via direct URL. If set to False, the record will appear in search results.
 
-
-
-
+---
 ### Temporal Coverage
-**URI:** dct_temporal_sm<br>
-**Required:** No<br>
-**Repeatable:** Yes<br>
-**Type:** Array<br>
+**URI:** dct_temporal_sm<br/>
+**Required:** No<br/>
+**Repeatable:** Yes<br/>
+**Type:** Array<br/>
 **Displayed:** Yes
 
 **Description:**  This represents the "Ground Condition" of the resource, meaning the time period data was collected or is intended to represent. Displays on the item page in the Year value.
 
 **Instructions:**  Record temporal coverage using one of the following formats: YYYY or YYYY-YYYY. If possible, provide a precise year or year range like “1901”, “1970-1973”. If unsure of exact dates, provide a close estimate using a year range rounded up or down to the nearest decade. Examples include:  “1900-1910”, “1750-1800”, “1800-1900”, “1930-1960”, “1880-1900”. Use one dash without any additional spaces to separate date ranges. Always use four integers (YYYY) for years. If completely unknown, do not include this element.
 
-***Example 1:***<br>
-*Temporal Coverage:* 1900-1910<br>
-*Date Issued:* 1911<br>
-*Solr Year:* 1900<br>
+<details>
+<summary><b>Examples</b></summary>
 
-***Example 2:***<br>
-*Temporal Coverage:* 1983<br>
-*Date Issued:* 1983<br>
-*Solr Year:* 1983<br>
+***Example 1:***<br/>
+*Temporal Coverage:* 1900-1910<br/>
+*Date Issued:* 1911<br/>
+*Solr Year:* 1900<br/>
 
-***Example 3:***<br>
-*Temporal Coverage:* Unknown<br>
-*Date Issued:* 2011<br>
-*Solr Year:* 2011<br>
+***Example 2:***<br/>
+*Temporal Coverage:* 1983<br/>
+*Date Issued:* 1983<br/>
+*Solr Year:* 1983<br/>
 
+***Example 3:***<br/>
+*Temporal Coverage:* Unknown<br/>
+*Date Issued:* 2011<br/>
+*Solr Year:* 2011<br/>
 
-
-### Appendix A: Mappings
-
-### Appendix B: Constructing names
-#### Instructions for personal names
-
-1. When choosing a name for a person, generally choose the most updated name by which the person is commonly known.  If no information on the person is publically available, use the name as it appears on the source.
-
-2. Record the surname as the first element, followed by a comma and other parts of the name.
-  - Bernhardt, Sarah
-  - Ching, Francis K. W.
-<br><br>
-3. Record similar terms (e.g., *Jr.*, *Sr.*, *fils*, *père*) and numbers (e.g., *III*) following the person’s given name or names, preceded by a comma.
-  - Saur, Karl-Otto, Jr.
-  - Hatfield, Frederick C., II
-<br><br>
-4. Record accents and other diacritical marks if they appear in the source of information or if they are integral to a name.
-  - Lévi, Éliphas, 1810-1875
-<br><br>
-5. Record birth and death dates of a person if known.
-  - Wiśniewski, Cleo, -1990
-  - Nakayama, Elle, 1923-2005
-  - Mwangi, Sarah, 1975-
-  - Smith, Agnes, 1900?-1998
-<br><br>
-6. Leave a space between each initial and another part of the name. Don’t leave a space between an initial and a comma.
-  - Du Bois, W. E. B. (William Edward Burghardt), 1868-1963
-  - Franco G. S., José Fernándo
-<br><br>
-7. In general, omit terms of honour and terms of address (Dr., Mr., Mrs., Frau, Madame) from the name.
-
-8. Check to make sure your constructed name is not already taken by another person in LCNAF. If so, try adding more detail to your name by expanding initials or adding dates.
-
-
-#### Instructions for corporate bodies
-
-1. Choose the name by which the corporate body is commonly identified.
-  - Topographical Survey Commission of Baltimore City
-  - North Carolina Floodplain Mapping Program
-<br><br>
-2. Capitalize each separate word or initial in the name except articles, prepositions, and conjunctions. Do not capitalize an article preceding the name, even when it is part of the official name.
-
-3. If a corporate body is a subdivision, department, or component of a parent body, record the name as a subdivision of the higher or related body.
-  - Canada. Topographical Survey Directorate
-  - Baltimore (Md.). Bureau of Plans & Surveys
-  - Johns Hopkins University. School of Advanced International Studies
-<br><br>
-4. Record accents and any other diacritical marks appearing in a name.
-  - Latitude 40° Inc.
-  - Dépot des cartes de la ville de Genève
-<br><br>
-5. Record initials without spaces.
-  - J.P.K. Maps (Firm)
-  - U.S. Lake Survey
-<br><br>
-6. If needed to distinguish one authorized access point from another (i.e., when two or more bodies have the same name or names so similar that they may be confused), include the name of the place associated with the corporate body.
-  - Sociedad Nacional de Agricultura (Chile)
-  - Governor’s Conference on Aging (Ariz.)
-  - Newport High School (Newport, Ky.)
-  - Newport High School (Newport, Wash.)
-<br><br>
-7. If there is no associated place, include a date associated with a corporate body if needed to distinguish one authorized access point from another.
-  - South Dakota. Department of Public Safety (1973–1984)
-  - South Dakota. Department of Public Safety (2003– )
-<br><br>
-8. If there is no associated place or date, include a designation if it assists in the understanding of the nature or purpose of the body.
-  - Maps & Atlases (Musical group)
-  - Maps and Agencies (Firm)
-<br><br>
-9. Check to make sure your constructed name is not already taken by another corporate body in LCNAF. If so, try adding more detail to your name by adding dates, a location, or a designation.
-
-### Appendix C
-#### Deriving descriptions from MARC records:
-
-If deriving description from a MARC record, concatenate the following components together if available to create the description. Expand abbreviations if possible. This may be done with a script.
-
- Description = *title component* + *summary component* + *scale component*.
- See below on how to formulate each component.
-
-*Title component:*
-- Concatenate fields below in the following order:
-  - 245 field, subfields $a +$b: Title
-  - 260/264, subfield $c: Date of Publication
-    - Do not add questionable publication dates. Remove all copyright symbols.
-  - 246 field(s), subfield $a: Varying Form of Title
-  - 250 field(s): Edition Statement
-
-*Summary component:*
-- Concatenate fields together in the following order. Skip any field(s) that will not be relevant or coherent in a digital context.
-  - 520 field(s): Summary note
-  - 500 field(s): General note
-  - 505 field(s): Formatted contents note
-  - 515 field(s): Numbering peculiarities note
-  - 525 field(s): Supplement note
-  - 59x field(s): Local JHU notes
-
-*Scale component:*
-- Select one of the following to comprise the scale component:
-  - 255 field, subfield $a: Cartographic Mathematical Data
-  - 507 field:  Scale Note for Graphic Material
-
-***Example 1:***
-
-*MARC fields:*
-
-245 $a Plan of Baltimore & vicinity : b| showing the proposed routes for bringing water from the Jones and Gwynns Falls & the Patapsco River /
-246 $a Plan of Baltimore and vicinity
-255 $a Scales of feet and miles [ca. 1:24,000].
-500 $a Relief shown by hachures and soundings.
-500 $a "Lith. by A. Hoen & Co. ... Baltimore."
-500 $a Identifies actual and proposed water resources, storage facilities, pipes and conduits, as well as roads and buildings in Baltimore and north and west of the city.
-
-*JHU-GMAP description:*
-
-Plan of Baltimore & vicinity: showing the proposed routes for bringing water from the Jones and Gwynns Falls & the Patapsco River, 1853. Relief shown by hachures and soundings. Identifies actual and proposed water resources, storage facilities, pipes and conduits, as well as roads and buildings in Baltimore and north and west of the city. Scales of feet and miles, approximately 1:24,000.
-
-*Explanation:*
-
-Did not include 246, as it does not differ greatly from main title. Did not include second 500 field as it would not make sense out of context. Removed brackets from field 255, and expanded abbreviation “ca.” to approximately.
-
-***Example 2:***
-
-*MARC fields:*
-
-245 $a Virginia, Marylandia et Carolina in America septentrionali Britannorum industria excultae /
-255  $a Scale of German miles (Milliaria Germanica) [ca. 1:2,000,000].
-260 $c [1759?]
-500 $a Hand colored.
-500 $a Relief shown pictorially and by hachures. Depths shown by soundings.
-500 $a From Homann Erben's Atlas geographicvs maior exhibens tellurem. 1753-1759 [i.e. 1781; v. 1, 1759].
-500 $a Described in William P. Cumming's The southeast in early maps as first appearing in J.B. Homann's Atlas novus, 1714.
-500 $a Also covers New Jersey, Southern Pennsylvania, and New York City region.
-500 $a Includes engraved ill. around title.
-
-*JHU-GMAP description:*
-
-Virginia, Marylandia et Carolina in America septentrionali Britannorum industria excultae. Hand colored. Relief shown pictorially and by hachures. Depths shown by soundings. Described in William P. Cumming's The southeast in early maps as first appearing in J.B. Homann's Atlas novus, 1714. Also covers New Jersey, Southern Pennsylvania, and New York City region. Includes engraved illustrations around title. Scale of German miles (Milliaria Germanica), approximately 1:2,000,000.
-
-*Explanation:*
-
-Did not include third 500 field due to lack of clarity. Expanded abbreviation “ill.” to "illustration" in last 500 field. Removed brackets from field 255, and expanded abbreviation “ca.” to approximately.
+</details>
