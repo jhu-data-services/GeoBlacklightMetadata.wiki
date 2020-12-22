@@ -1,4 +1,4 @@
-### Bounding Box
+## Bounding Box
 **URI:** solr_geom<br/>
 **Required:** Yes<br/>
 **Repeatable:** No<br/>
@@ -43,7 +43,7 @@ Later, a script will automatically fit the bounding box into the ENVELOPE WKT (f
 
 ---
 
-### Description
+## Description
 **URI:** dc_description_s<br/>
 **Required:** Yes<br/>
 **Repeatable:** No<br/>
@@ -139,7 +139,7 @@ Projection and 1000-meter grid ticks: Maryland State Plane Coordinate System
 
 ---
 
-### Format
+## Format
 **URI:** dc_format_s<br/>
 **Required:** Yes<br/>
 **Repeatable:** No<br/>
@@ -189,7 +189,7 @@ The identified file types can be classified into the following:
 
 ---
 
-### Geometry Type
+## Geometry Type
 **URI:** layer_geom_type_s<br/>
 **Required:** Yes<br/>
 **Repeatable:** No<br/>
@@ -245,7 +245,7 @@ Note that multipart geometries, where one feature is made up of multiple simple 
 
 ---
 
-### Provenance
+## Provenance
 **URI:** dct_provenance_s<br/>
 **Required:** Yes<br/>
 **Repeatable:** No<br/>
@@ -260,7 +260,7 @@ Note that multipart geometries, where one feature is made up of multiple simple 
 
 ---
 
-### Slug
+## Slug
 **URI:** layer_slug_s<br/>
 **Required:** Yes<br/>
 **Repeatable:** No<br/>
@@ -273,7 +273,7 @@ Note that multipart geometries, where one feature is made up of multiple simple 
 
 ---
 
-### Spatial Coverage
+## Spatial Coverage
 **URI:** dct_spatial_sm<br/>
 **Required:** Yes<br/>
 **Repeatable:** Yes<br/>
@@ -299,7 +299,7 @@ Do not use ending punctuation. Always normalize your place names out to the coun
 
 ---
 
-### Subject
+## Subject
 
 **URI:** dc_subject_sm<br/>
 **Required:** Yes<br/>
@@ -343,7 +343,7 @@ Do not use ending punctuation. Always normalize your place names out to the coun
 
 ---
 
-### Title
+## Title
 
 **URI:** dc_title_s<br/>
 **Required:** Yes<br/>
@@ -515,7 +515,7 @@ If there is no established heading created for the publisher:
 
 ---
 
-### Language
+## Language
 
 **URI:** dc_language_sm<br/>
 **Required:** No<br/>
@@ -547,7 +547,7 @@ If there is no established heading created for the publisher:
 
 ---
 
-### Layer ID
+## Layer ID
 **URI:** layer_id_s<br/>
 **Required:** No<br/>
 **Repeatable:** No<br/>
@@ -566,7 +566,7 @@ If there is no established heading created for the publisher:
 
 ---
 
-### Modified Date
+## Modified Date
 
 **URI:** layer_modified_dt<br/>
 **Required:** No<br/>
@@ -582,7 +582,7 @@ For the individual creating and/or running the script: Use the XML Schema dateTi
 
 ---
 
-### Publisher
+## Publisher
 
 **URI:** dc_publisher_sm <br/>
 **Required:** No<br/>
@@ -627,7 +627,7 @@ If there is no established heading created for the publisher:
 
 ---
 
-### Solr Year
+## Solr Year
 **URI:** solr_year_i<br/>
 **Required:** No<br/>
 **Repeatable:** No<br/>
@@ -659,7 +659,7 @@ If there is no established heading created for the publisher:
 
 ---
 
-### Suppressed
+## Suppressed
 **URI:** suppressed_b<br/>
 **Required:** No<br/>
 **Repeatable:** No<br/>
@@ -674,7 +674,8 @@ If there is no established heading created for the publisher:
 **Instructions:** Set to either “True" or "False". If set to True, the record will not appear in search results. It is still accessible from the Data Relations widget and via direct URL. If set to False, the record will appear in search results.
 
 ---
-### Temporal Coverage
+
+## Temporal Coverage
 **URI:** dct_temporal_sm<br/>
 **Required:** No<br/>
 **Repeatable:** Yes<br/>

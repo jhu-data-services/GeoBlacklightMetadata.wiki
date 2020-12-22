@@ -1,5 +1,4 @@
-### Appendix C
-#### Deriving descriptions from MARC records:
+## Appendix C: Deriving descriptions from MARC records:
 
 If deriving description from a MARC record, concatenate the following components together if available to create the description. Expand abbreviations if possible. This may be done with a script.
 
