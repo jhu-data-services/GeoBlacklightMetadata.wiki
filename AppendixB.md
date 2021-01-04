@@ -1,6 +1,6 @@
 ## Appendix B: Constructing Names
 
-###Instructions for personal names
+### Instructions for personal names
 
 1. When choosing a name for a person, generally choose the most updated name by which the person is commonly known.  If no information on the person is publically available, use the name as it appears on the source.
 
