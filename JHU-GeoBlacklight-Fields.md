@@ -558,11 +558,14 @@ If there is no established heading created for the publisher:
 
 **Instructions:** Only the layer name is added here. The base service endpoint URLs (e.g. "https://maps-public.geo.nyu.edu/geoserver/sdr/wms") are added to the dct_references_s field. Please note: **This value is only used when you have WxS services listed in your external references (dct_references_s)**. This field is not used for ArcGIS Rest Services.
 
-***Example:***
+<details>
+<summary><b>Examples</b></summary>
 
 *Title:* Cemeteries: Howard County, Maryland, 2014<br/>
 *References:* {\"http://www.opengis.net/def/serviceType/ogc/wfs\":\"https://data.howardcountymd.gov/geoserver/wfs\",\"http://www.opengis.net/def/serviceType/ogc/wms\":\"https://data.howardcountymd.gov/geoserver/wms\",\"http://schema.org/url\":\"https://data.howardcountymd.gov/\"}<br/>
 *Layer ID:* general:Cemeteries
+
+</details>
 
 ---
 
